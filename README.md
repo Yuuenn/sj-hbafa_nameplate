@@ -10,6 +10,8 @@
 
 应用支持在页面中临时上传 JPG 背景，也可以替换默认文件 `web/public/images/nameplate-background.jpg`。仓库内的 [`skills/nameplate-template-generator/SKILL.md`](skills/nameplate-template-generator/SKILL.md) 提供了可复用生成器，可根据透明 PNG Logo、机构显示名和配色生成相同比例的默认模板。
 
+也可以从 [GitHub Releases](https://github.com/Yuuenn/sj-hbafa_nameplate/releases) 下载独立的 `nameplate-template-generator.zip`，解压后安装到支持 Agent Skills 标准的客户端。该 skill 同时兼容 OpenAI Codex 与 WorkBuddy 的公共格式。
+
 ## 功能
 
 - 一行填写一位参会人员，可追加和删除

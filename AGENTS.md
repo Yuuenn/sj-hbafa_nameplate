@@ -16,7 +16,8 @@
 - 当前示例部署域名为 `name.idol.gold`，正式环境域名由部署单位确定
 - GitHub Actions 的 `.github/workflows/ci.yml` 负责构建校验；部署可由静态 Web 服务器、校内 GitLab CI、离线文件包或其他经批准的平台完成
 - 校内正式版本不得使用 GitHub Pages；公开演示仓库的 `presentation` 默认分支允许使用 GitHub Pages
-- 不得重新加入 GitHub Release、Windows 安装包或 Cloudflare R2 发布链路
+- 校内正式版本不得使用 GitHub Release；公开演示仓库允许通过 GitHub Release 分发独立的 skill ZIP
+- 不得重新加入 Windows 安装包或 Cloudflare R2 发布链路
 
 ## 常用命令
 
