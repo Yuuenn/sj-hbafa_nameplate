@@ -1,0 +1,4 @@
+interface:
+  display_name: 桌签背景模板生成器
+  short_description: 为 Yuuenn/sj-hbafa_nameplate 生成桌签背景
+  default_prompt: 请根据我的透明 Logo、机构名称和配色，为 GitHub 项目 Yuuenn/sj-hbafa_nameplate 生成 JPG 桌签背景模板。

@@ -1,0 +1,12 @@
+/nameplate-*/
+build/
+dist/
+bin/
+obj/
+release/
+tmp/
+*.user
+*.suo
+.vs/
+__pycache__/
+*.pyc
